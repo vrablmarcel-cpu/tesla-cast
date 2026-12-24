@@ -53,13 +53,13 @@ button:disabled{cursor:default}
 .battery-line .num{font-size:clamp(23px,min(7.5cqw,8.6cqh),49px)}
 .range-inline{font-size:clamp(12px,min(3.3cqw,4.2cqh),22px);font-weight:500;line-height:1;color:#777;font-variant-numeric:tabular-nums;white-space:nowrap}
 .stats .bar{width:100%;margin:2px 0}
-.metrics{flex:1;grid-template-rows:minmax(0,1.25fr) repeat(3,minmax(0,1fr));gap:clamp(3px,.8cqh,7px)}
-.metric{gap:clamp(3px,.9cqw,7px);padding:2px clamp(4px,.9cqw,9px);border-radius:8px}
+.metrics{flex:1;align-self:flex-end;width:94%;max-height:74%;grid-template-rows:minmax(0,1.25fr) repeat(3,minmax(0,1fr));gap:clamp(2px,.65cqh,6px)}
+.metric{gap:clamp(2px,.7cqw,6px);padding:1px clamp(3px,.65cqw,7px);border-radius:8px}
 .metric .small{width:clamp(13px,min(2.9cqw,4.4cqh),24px);height:clamp(13px,min(2.9cqw,4.4cqh),24px)}
 .metric .content{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:4px;row-gap:1px}
-.metric-label{font-size:clamp(9px,min(1.95cqw,2.7cqh),14px);white-space:normal;line-height:1.04}
-.metric strong{font-size:clamp(12px,min(3.05cqw,4.5cqh),25px);text-align:right}
-.charge-info{grid-column:1/-1;font-size:clamp(8px,min(1.7cqw,2.3cqh),12px);gap:4px}
+.metric-label{font-size:clamp(11px,min(2.22cqw,3.15cqh),16px);font-weight:500;white-space:normal;line-height:1.04}
+.metric strong{font-size:clamp(14px,min(3.45cqw,5.25cqh),29px);text-align:right}
+.charge-info{grid-column:1/-1;font-size:clamp(9px,min(1.95cqw,2.55cqh),13px);gap:4px}
 .status-line{max-width:100%}
 @media(max-width:480px) and (min-height:600px){.top{grid-template-columns:minmax(0,55fr) minmax(0,45fr)}.metric .content{grid-template-columns:1fr}.metric strong{text-align:left}.charge-info{grid-column:1}.battery-line{gap:4px}}
 
