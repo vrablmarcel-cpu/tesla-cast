@@ -50,8 +50,9 @@ button:disabled{cursor:default}
 .stats{align-items:stretch;text-align:left;gap:2px;min-width:0}
 .battery-stat{align-items:flex-start;gap:2px}
 .battery-line{display:flex;align-items:baseline;gap:clamp(6px,1.3cqw,12px);white-space:nowrap;min-width:0}
-.battery-line .num{font-size:clamp(23px,min(7.5cqw,8.6cqh),49px)}
-.range-inline{font-size:clamp(12px,min(3.3cqw,4.2cqh),22px);font-weight:500;line-height:1;color:#777;font-variant-numeric:tabular-nums;white-space:nowrap}
+.battery-line{font-size:clamp(15px,min(5.1cqw,8.6cqh),49px)}
+.battery-line .num,.battery-line .range-inline{font-size:inherit}
+.range-inline{font-weight:500;line-height:1;color:#777;font-variant-numeric:tabular-nums;white-space:nowrap}
 .stats .bar{width:100%;margin:2px 0}
 .metrics{flex:1;align-self:flex-end;width:94%;max-height:74%;grid-template-rows:minmax(0,1.25fr) repeat(3,minmax(0,1fr));gap:clamp(2px,.65cqh,6px)}
 .metric{gap:clamp(2px,.7cqw,6px);padding:1px clamp(3px,.65cqw,7px);border-radius:8px}
